@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Placeholder — dark studio with vehicle silhouette">
+  <defs>
+    <linearGradient id="studioBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#101015"/>
+      <stop offset="35%" stop-color="#08080c"/>
+      <stop offset="100%" stop-color="#050508"/>
+    </linearGradient>
+    <linearGradient id="ceilingLight" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.14)"/>
+      <stop offset="25%" stop-color="rgba(255,255,255,0.03)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#0a0a0f"/>
+      <stop offset="15%" stop-color="#12121a"/>
+      <stop offset="45%" stop-color="#0d0d12"/>
+      <stop offset="100%" stop-color="#040405"/>
+    </linearGradient>
+    <linearGradient id="floorSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0)"/>
+      <stop offset="35%" stop-color="rgba(255,255,255,0.04)"/>
+      <stop offset="50%" stop-color="rgba(201,169,98,0.06)"/>
+      <stop offset="65%" stop-color="rgba(255,255,255,0.03)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <linearGradient id="carBody" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#16161e"/>
+      <stop offset="30%" stop-color="#22222c"/>
+      <stop offset="55%" stop-color="#18181f"/>
+      <stop offset="78%" stop-color="#1e1e28"/>
+      <stop offset="100%" stop-color="#121218"/>
+    </linearGradient>
+    <linearGradient id="carHighlight" x1="100%" y1="30%" x2="0%" y2="70%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.22)"/>
+      <stop offset="40%" stop-color="rgba(255,255,255,0)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <linearGradient id="reflection" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="rgba(30,30,38,0.5)"/>
+      <stop offset="100%" stop-color="rgba(5,5,8,0)"/>
+    </linearGradient>
+    <radialGradient id="rimLight" cx="78%" cy="42%" r="45%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.09)"/>
+      <stop offset="55%" stop-color="rgba(201,169,98,0.04)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+    <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="floorBlur" x="-5%" y="-5%" width="110%" height="110%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="url(#studioBg)"/>
+  <rect width="1200" height="220" fill="url(#ceilingLight)" opacity="0.9"/>
+  <ellipse cx="600" cy="520" rx="520" ry="120" fill="url(#rimLight)" filter="url(#softBlur)" opacity="0.85"/>
+  <!-- Floor plane -->
+  <rect y="480" width="1200" height="320" fill="url(#floor)"/>
+  <rect y="480" width="1200" height="140" fill="url(#floorSheen)" opacity="0.9"/>
+  <line x1="0" y1="482" x2="1200" y2="482" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <!-- Haze -->
+  <rect y="300" width="1200" height="200" fill="rgba(8,8,12,0.35)" filter="url(#softBlur)" opacity="0.6"/>
+  <!-- Vehicle mass -->
+  <path fill="url(#carBody)" d="M140 445c85-95 280-115 520-100 120 6 230 32 320 78 48 26 88 58 115 92 12 16 22 34 28 52H125c6-42 10-78 15-122z"/>
+  <path fill="#0e0e14" d="M165 455c160-72 340-82 515-70 105 8 200 35 275 72 40 22 72 48 95 78H155c4-28 6-52 10-80z"/>
+  <!-- Cabin / glass -->
+  <path fill="rgba(20,22,32,0.95)" d="M380 438c120-48 240-55 360-35 55 10 105 28 148 52l-8 35c-95-42-205-62-330-58-115 4-225 28-318 68l-52-62z"/>
+  <path fill="url(#carHighlight)" d="M395 432c200-55 380-50 520 25 35 20 62 45 82 72H390c2-35 3-65 5-97z" opacity="0.7"/>
+  <!-- Chrome shoulder line -->
+  <path fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.2" d="M200 418c200-40 400-48 580-28 95 12 180 38 250 78"/>
+  <path fill="none" stroke="rgba(201,169,98,0.15)" stroke-width="0.8" d="M220 424c190-35 370-42 540-25"/>
+  <!-- Wheel hints -->
+  <ellipse cx="320" cy="468" rx="38" ry="14" fill="#0a0a0e" opacity="0.9"/>
+  <ellipse cx="318" cy="466" rx="28" ry="10" fill="#1a1a22" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <ellipse cx="920" cy="468" rx="40" ry="15" fill="#0a0a0e" opacity="0.9"/>
+  <ellipse cx="918" cy="466" rx="30" ry="11" fill="#1a1a22" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <!-- Reflection on floor -->
+  <g transform="translate(0,970) scale(1,-1)" opacity="0.35" filter="url(#floorBlur)">
+    <path fill="url(#reflection)" d="M140 445c85-95 280-115 520-100 120 6 230 32 320 78 48 26 88 58 115 92 28 52 28 52 28 52H125z"/>
+  </g>
+  <rect y="480" width="1200" height="160" fill="url(#studioBg)" opacity="0.25"/>
+</svg>
