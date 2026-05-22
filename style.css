@@ -5932,6 +5932,102 @@ p {
     line-height: 1.35;
     letter-spacing: 0.02em;
   }
+
+  /* Best deals — two cards were side-by-side with a squeezed price column (vertical letters) */
+  .services-deals__grid {
+    grid-template-columns: 1fr;
+    gap: clamp(var(--space-6), 2.5vw, var(--space-8));
+  }
+
+  .deal-card {
+    grid-template-columns: minmax(0, 1fr) minmax(10.5rem, 13.5rem);
+    column-gap: clamp(var(--space-5), 2.5vw, var(--space-8));
+    padding: clamp(var(--space-5), 2vw, var(--space-8));
+  }
+
+  .deal-card__aside {
+    padding-left: clamp(var(--space-4), 2vw, var(--space-6));
+    border-left: 1px solid rgba(201, 169, 98, 0.12);
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+  }
+
+  .deal-card__price-panel {
+    text-align: left;
+  }
+
+  .deal-card__price-eyebrow {
+    margin-left: 0;
+    width: auto;
+    max-width: 100%;
+    line-height: 1.35;
+  }
+
+  .deal-card__price-was-row {
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    gap: var(--space-2);
+  }
+
+  .deal-card__price-was-label {
+    flex: 1 1 auto;
+    min-width: 0;
+    max-width: 65%;
+    letter-spacing: 0.1em;
+    line-height: 1.4;
+    white-space: normal;
+  }
+
+  .deal-card__price-was {
+    flex-shrink: 0;
+  }
+
+  .deal-card__price-hero .deal-card__price-now-label {
+    margin-left: 0;
+    width: auto;
+    letter-spacing: 0.14em;
+  }
+
+  .deal-card__price-hero::after {
+    margin-left: 0;
+    background: linear-gradient(90deg, rgba(201, 169, 98, 0.88), rgba(201, 169, 98, 0.06));
+  }
+
+  .deal-card__price-now {
+    text-align: left;
+    font-size: clamp(1.875rem, 4.2vw, 2.75rem);
+  }
+
+  .deal-card__price-incentive {
+    align-items: flex-start;
+  }
+
+  .deal-card__save-pill {
+    justify-content: flex-start;
+  }
+
+  .deal-card__save-label {
+    letter-spacing: 0.14em;
+  }
+
+  .deal-card__name {
+    font-size: clamp(1.2rem, 2.6vw, 1.65rem);
+    line-height: 1.25;
+  }
+
+  .deal-card__desc {
+    font-size: 0.875rem;
+    line-height: 1.55;
+  }
+
+  .deal-card__list {
+    gap: var(--space-2) var(--space-4);
+  }
+
+  .deal-card__list li {
+    font-size: 0.75rem;
+  }
 }
 
 @media (max-width: 767px) {
