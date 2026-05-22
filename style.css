@@ -5827,6 +5827,113 @@ p {
   }
 }
 
+/*
+ * Phone “Request desktop site” / wide touch layout (not real PC with mouse).
+ * Desktop breakpoints apply but 100vw hero breakout leaves ~10% empty strip
+ * on the right. Stretch to full width; hover:hover desktops are unchanged.
+ */
+@media (hover: none) and (min-width: 768px) {
+  html,
+  body {
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .hero__grid--cinematic .hero__media {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .section--services .services__inner.container--wide,
+  .section--products .products__inner.container--wide,
+  .results__inner.container--wide {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .results__featured:has(.compare--paired) {
+    width: 100%;
+    max-width: 100%;
+    align-self: stretch;
+  }
+
+  .results__featured:has(.compare--paired) .results__featured-center,
+  .results__featured:has(.compare--paired)
+    .results__featured-center
+    .compare.compare--paired,
+  .results__featured:has(.compare--paired) .compare--paired .compare__viewport {
+    width: 100%;
+    max-width: 100%;
+    margin-inline: auto;
+    box-sizing: border-box;
+  }
+
+  /* “More of our work” — 3 per row, compact so nothing clips on phone desktop */
+  .results__inner.container--wide {
+    padding-inline: clamp(0.5rem, 1.5vw, 0.875rem);
+  }
+
+  .results__showcase,
+  .results__gallery {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+  }
+
+  .results__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.4rem, 0.9vw, 0.625rem);
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .results__grid > li {
+    min-width: 0;
+  }
+
+  .result-card {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .result-card__media {
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.32);
+  }
+
+  .result-card__hint {
+    right: 0.3rem;
+    bottom: 0.3rem;
+    font-size: 0.5rem;
+    letter-spacing: 0.08em;
+    padding: 0.22rem 0.38rem;
+  }
+
+  .result-card__hint--touch {
+    font-size: 0.5rem;
+    letter-spacing: 0.1em;
+    padding: 0.28rem 0.42rem;
+  }
+
+  .result-card__label {
+    margin-top: 0.45rem;
+    padding-inline: 0;
+    max-width: none;
+    font-size: 0.625rem;
+    line-height: 1.35;
+    letter-spacing: 0.02em;
+  }
+}
+
 @media (max-width: 767px) {
   html,
   body {
